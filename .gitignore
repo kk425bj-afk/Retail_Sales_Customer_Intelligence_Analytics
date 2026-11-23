@@ -1,0 +1,13 @@
+# Dataset files
+Dataset/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
